@@ -1,0 +1,3642 @@
+[
+  {
+    "name": "118漫画",
+    "fileName": "pp001_m_ccshwy_com.js",
+    "key": "pp001_m_ccshwy_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "118漫画（PC）",
+    "fileName": "pp002_www_ccshwy_com.js",
+    "key": "pp002_www_ccshwy_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "1316漫画",
+    "fileName": "pp003_m_mm1316_com.js",
+    "key": "pp003_m_mm1316_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "1359漫画",
+    "fileName": "pp004_m_espipe_com.js",
+    "key": "pp004_m_espipe_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "1359漫画（PC）",
+    "fileName": "pp005_www_espipe_com.js",
+    "key": "pp005_www_espipe_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "13漫画",
+    "fileName": "pp006_m_w13k_com.js",
+    "key": "pp006_m_w13k_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "147漫画",
+    "fileName": "pp007_m_xmh124_com.js",
+    "key": "pp007_m_xmh124_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "163漫画",
+    "fileName": "pp008_m_163dmh_com.js",
+    "key": "pp008_m_163dmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "168漫画",
+    "fileName": "pp009_www_168manhua_com.js",
+    "key": "pp009_www_168manhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "168漫画",
+    "fileName": "pp010_m_168manhua_com.js",
+    "key": "pp010_m_168manhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "168漫画",
+    "fileName": "pp011_m_quarkmanhua_com.js",
+    "key": "pp011_m_quarkmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "168漫画（PC）",
+    "fileName": "pp012_www_168manhua_com.js",
+    "key": "pp012_www_168manhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "168漫画（PC）",
+    "fileName": "pp013_www_quarkmanhua_com.js",
+    "key": "pp013_www_quarkmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "178漫画",
+    "fileName": "pp014_178mh_com.js",
+    "key": "pp014_178mh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "2020漫画",
+    "fileName": "pp015_m_2020mh_com.js",
+    "key": "pp015_m_2020mh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "250漫画",
+    "fileName": "pp016_www_mh250_com.js",
+    "key": "pp016_www_mh250_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "258漫画",
+    "fileName": "pp017_m_wnixk_com.js",
+    "key": "pp017_m_wnixk_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "258漫画（PC）",
+    "fileName": "pp018_www_wnixk_com.js",
+    "key": "pp018_www_wnixk_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "2Comic",
+    "fileName": "pp019_x_twocomic_com.js",
+    "key": "pp019_x_twocomic_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "31漫画",
+    "fileName": "pp020_m_31mh_cc.js",
+    "key": "pp020_m_31mh_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "360漫画",
+    "fileName": "pp021_m_100fanwo_com.js",
+    "key": "pp021_m_100fanwo_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "360漫画",
+    "fileName": "pp022_www_360mh_cc.js",
+    "key": "pp022_www_360mh_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "360漫画（PC）",
+    "fileName": "pp023_www_100fanwo_com.js",
+    "key": "pp023_www_100fanwo_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "369漫画",
+    "fileName": "pp024_m_369manhua_com.js",
+    "key": "pp024_m_369manhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "36漫画",
+    "fileName": "pp025_www_36mh_com.js",
+    "key": "pp025_www_36mh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "40漫画",
+    "fileName": "pp026_www_40manhua_com.js",
+    "key": "pp026_www_40manhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "43423漫画",
+    "fileName": "pp027_www_43423_cc.js",
+    "key": "pp027_www_43423_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "43423漫画",
+    "fileName": "pp028_www_43423_cc.js",
+    "key": "pp028_www_43423_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "43423漫画网",
+    "fileName": "pp029_m_43423_net.js",
+    "key": "pp029_m_43423_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "517漫画",
+    "fileName": "pp030_m_517mh_net.js",
+    "key": "pp030_m_517mh_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "517漫画（PC）",
+    "fileName": "pp031_www_517mh_net.js",
+    "key": "pp031_www_517mh_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "51漫画",
+    "fileName": "pp032_www_51comics_com.js",
+    "key": "pp032_www_51comics_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "520漫画",
+    "fileName": "pp033_m_kokomh_com.js",
+    "key": "pp033_m_kokomh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "522漫画",
+    "fileName": "pp034_www_522manhua_com.js",
+    "key": "pp034_www_522manhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "57漫画",
+    "fileName": "pp035_m_wuqimh_com.js",
+    "key": "pp035_m_wuqimh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "57漫画",
+    "fileName": "pp036_m_wuqimh_net.js",
+    "key": "pp036_m_wuqimh_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "58漫画",
+    "fileName": "pp037_m_58puxin_com.js",
+    "key": "pp037_m_58puxin_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "61漫画",
+    "fileName": "pp038_www_m7478_cn.js",
+    "key": "pp038_www_m7478_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "733动漫",
+    "fileName": "pp039_73mh_app.js",
+    "key": "pp039_73mh_app",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "733动漫",
+    "fileName": "pp040_www_733_so.js",
+    "key": "pp040_www_733_so",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "733漫画",
+    "fileName": "pp041_m_733mh_com.js",
+    "key": "pp041_m_733mh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "7漫画",
+    "fileName": "pp042_m_7stary_com.js",
+    "key": "pp042_m_7stary_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "7漫画网",
+    "fileName": "pp043_m_mom7_net.js",
+    "key": "pp043_m_mom7_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "85漫画",
+    "fileName": "pp044_m_888sns_com.js",
+    "key": "pp044_m_888sns_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "8Comic",
+    "fileName": "pp045_comicvip_com.js",
+    "key": "pp045_comicvip_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "90漫画",
+    "fileName": "pp046_m_90mh_com.js",
+    "key": "pp046_m_90mh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "90漫画",
+    "fileName": "pp047_wap_90mh_org.js",
+    "key": "pp047_wap_90mh_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "90漫画（PC）",
+    "fileName": "pp048_www_90mh_com.js",
+    "key": "pp048_www_90mh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "90漫画（PC）",
+    "fileName": "pp049_www_90mh_org.js",
+    "key": "pp049_www_90mh_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "92漫画",
+    "fileName": "pp050_wap_92mh_com.js",
+    "key": "pp050_wap_92mh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "ACG和谐漫画",
+    "fileName": "pp051_m_acgzone_net.js",
+    "key": "pp051_m_acgzone_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "ACG漫画网（H漫）",
+    "fileName": "pp052_www_acgmhb_com.js",
+    "key": "pp052_www_acgmhb_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "AIOCMIC（H漫）",
+    "fileName": "pp053_aicomic_org.js",
+    "key": "pp053_aicomic_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "A漫（H漫）",
+    "fileName": "pp054_aman5_com.js",
+    "key": "pp054_aman5_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "BestGirlSex（H漫）",
+    "fileName": "pp055_bestgirlsexy_com.js",
+    "key": "pp055_bestgirlsexy_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "BikaBika漫画",
+    "fileName": "pp056_m_bikamanhua_com.js",
+    "key": "pp056_m_bikamanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "BuffACG漫画",
+    "fileName": "pp057_www_51hman_com.js",
+    "key": "pp057_www_51hman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "CC178漫画",
+    "fileName": "pp058_cc178_cn.js",
+    "key": "pp058_cc178_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "CCC追漫台",
+    "fileName": "pp059_creative_comic_tw.js",
+    "key": "pp059_creative_comic_tw",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "CC漫画",
+    "fileName": "pp060_m_ccdm13_com.js",
+    "key": "pp060_m_ccdm13_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "CC漫画",
+    "fileName": "pp061_m_ccdm15_com.js",
+    "key": "pp061_m_ccdm15_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "CC漫画",
+    "fileName": "pp062_m_ccdmb_com.js",
+    "key": "pp062_m_ccdmb_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "CC漫画12",
+    "fileName": "pp063_www_ccmh12_com.js",
+    "key": "pp063_www_ccmh12_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "CC漫画网",
+    "fileName": "pp064_www_ccmh16_com.js",
+    "key": "pp064_www_ccmh16_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "CC漫画（PC）",
+    "fileName": "pp065_www_ccdm13_com.js",
+    "key": "pp065_www_ccdm13_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "CC漫画（PC）",
+    "fileName": "pp066_www_ccdm15_com.js",
+    "key": "pp066_www_ccdm15_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "CC漫画（PC）",
+    "fileName": "pp067_www_ccdmb_com.js",
+    "key": "pp067_www_ccdmb_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "GAYRB漫画",
+    "fileName": "pp068_gaygg_cc.js",
+    "key": "pp068_gaygg_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "HiComic",
+    "fileName": "pp069_hicomic_net.js",
+    "key": "pp069_hicomic_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "HotAsiaGirl（H漫）",
+    "fileName": "pp070_hotgirl_asia.js",
+    "key": "pp070_hotgirl_asia",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "KAN漫画",
+    "fileName": "pp071_kanbook_net.js",
+    "key": "pp071_kanbook_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "K漫画（H漫）",
+    "fileName": "pp072_kmh004_com.js",
+    "key": "pp072_kmh004_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "LRY漫画（APP）",
+    "fileName": "pp073_api_pingcc_cn.js",
+    "key": "pp073_api_pingcc_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "LU85漫画",
+    "fileName": "pp074_www_lu85_com.js",
+    "key": "pp074_www_lu85_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "L漫画",
+    "fileName": "pp075_lmanhua_com.js",
+    "key": "pp075_lmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "MOXI动漫",
+    "fileName": "pp076_www_moxidongman_com.js",
+    "key": "pp076_www_moxidongman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "MUA韩漫（H漫）",
+    "fileName": "pp077_www_muamh_com.js",
+    "key": "pp077_www_muamh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "MYCOMIC",
+    "fileName": "pp078_mycomic_com.js",
+    "key": "pp078_mycomic_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "Mangabz",
+    "fileName": "pp079_www_mangabz_com.js",
+    "key": "pp079_www_mangabz_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "OH漫画",
+    "fileName": "pp080_www_ohmanhua_com.js",
+    "key": "pp080_www_ohmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "ONE漫画",
+    "fileName": "pp081_www_onemanhua_com.js",
+    "key": "pp081_www_onemanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "RoozFun漫画",
+    "fileName": "pp082_www_roozfun_com.js",
+    "key": "pp082_www_roozfun_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "SS漫画",
+    "fileName": "pp083_ssmh_cc.js",
+    "key": "pp083_ssmh_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "Toptoon（正版）",
+    "fileName": "pp084_www_toptoon_net.js",
+    "key": "pp084_www_toptoon_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "TuHao漫画",
+    "fileName": "pp085_m_tuhao456_com.js",
+    "key": "pp085_m_tuhao456_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "TuHao漫画（PC）",
+    "fileName": "pp086_tuhao456_com.js",
+    "key": "pp086_tuhao456_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "UU韩漫（H漫）",
+    "fileName": "pp087_www_uuhanman_com.js",
+    "key": "pp087_www_uuhanman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "Webtoon",
+    "fileName": "pp088_us_webtoons_com.js",
+    "key": "pp088_us_webtoons_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "Webtoon",
+    "fileName": "pp089_www_webtoons_com.js",
+    "key": "pp089_www_webtoons_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "Webtoon中文",
+    "fileName": "pp090_us_m_webtoons_com.js",
+    "key": "pp090_us_m_webtoons_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "W漫画",
+    "fileName": "pp091_www_wmanhua_com.js",
+    "key": "pp091_www_wmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "X18漫画",
+    "fileName": "pp092_m_x18mh_com.js",
+    "key": "pp092_m_x18mh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "X18漫画（PC）",
+    "fileName": "pp093_www_x18mh_com.js",
+    "key": "pp093_www_x18mh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "XX韩漫（H漫）",
+    "fileName": "pp094_www_xxhm_net.js",
+    "key": "pp094_www_xxhm_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "X漫画",
+    "fileName": "pp095_www_xmanhua_com.js",
+    "key": "pp095_www_xmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "X漫（H漫）",
+    "fileName": "pp096_xman7_org.js",
+    "key": "pp096_xman7_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "YYDS漫画",
+    "fileName": "pp097_www_yydsmh_com.js",
+    "key": "pp097_www_yydsmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "一个漫画（H漫）",
+    "fileName": "pp098_www_amcomic_com.js",
+    "key": "pp098_www_amcomic_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "一念漫画",
+    "fileName": "pp099_m_yn887_com.js",
+    "key": "pp099_m_yn887_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "一本漫画（APP）",
+    "fileName": "pp100_app_yibenmanhua_com.js",
+    "key": "pp100_app_yibenmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "一漫网",
+    "fileName": "pp101_m_bx117_com.js",
+    "key": "pp101_m_bx117_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "一起看动漫",
+    "fileName": "pp102_www_17kdm_net.js",
+    "key": "pp102_www_17kdm_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "七七漫画",
+    "fileName": "pp103_www_77manhua_net.js",
+    "key": "pp103_www_77manhua_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "七七漫画",
+    "fileName": "pp104_qiim_cc.js",
+    "key": "pp104_qiim_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "七七漫画屋",
+    "fileName": "pp105_m_0373xx_com.js",
+    "key": "pp105_m_0373xx_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "七夕漫画",
+    "fileName": "pp106_www_qiximanhua_com.js",
+    "key": "pp106_www_qiximanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "世纪漫画",
+    "fileName": "pp107_m_manhua111_com.js",
+    "key": "pp107_m_manhua111_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "丽图·污漫画（H漫）",
+    "fileName": "pp108_litu100_xyz.js",
+    "key": "pp108_litu100_xyz",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "久五漫画",
+    "fileName": "pp109_m_99wushu_com.js",
+    "key": "pp109_m_99wushu_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "久插漫画（H漫）",
+    "fileName": "pp110_hm_9xxs_cc.js",
+    "key": "pp110_hm_9xxs_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "乐乐韩漫",
+    "fileName": "pp111_www_lelehm_com.js",
+    "key": "pp111_www_lelehm_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "乐乐韩漫",
+    "fileName": "pp112_www_hmwu_cc.js",
+    "key": "pp112_www_hmwu_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "乐语漫画",
+    "fileName": "pp113_m_leyuman_com.js",
+    "key": "pp113_m_leyuman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "乙女漫画",
+    "fileName": "pp114_m_nokiacn_net.js",
+    "key": "pp114_m_nokiacn_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "乙女漫画M",
+    "fileName": "pp115_m_yinvmh_com.js",
+    "key": "pp115_m_yinvmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "乙女漫画（PC）",
+    "fileName": "pp116_www_nokiacn_net.js",
+    "key": "pp116_www_nokiacn_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "九九韩漫",
+    "fileName": "pp117_www_99mh1_com.js",
+    "key": "pp117_www_99mh1_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "九啦啦漫画",
+    "fileName": "pp118_www_9la_la.js",
+    "key": "pp118_www_9la_la",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "二狗漫画",
+    "fileName": "pp119_m_zsc2_com.js",
+    "key": "pp119_m_zsc2_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "云漫画",
+    "fileName": "pp120_manhua10_yueriji_com.js",
+    "key": "pp120_manhua10_yueriji_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "云漫画",
+    "fileName": "pp121_yunmanhua2_yueriji_com.js",
+    "key": "pp121_yunmanhua2_yueriji_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "亲亲漫画",
+    "fileName": "pp122_m_acgwd_com.js",
+    "key": "pp122_m_acgwd_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "亲亲漫画",
+    "fileName": "pp123_m_acgcd_com.js",
+    "key": "pp123_m_acgcd_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "仙漫画",
+    "fileName": "pp124_m_xianmanwang_com.js",
+    "key": "pp124_m_xianmanwang_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "仙漫画（PC）",
+    "fileName": "pp125_www_xianmanwang_com.js",
+    "key": "pp125_www_xianmanwang_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "优娱酷",
+    "fileName": "pp126_www_uyuku_com.js",
+    "key": "pp126_www_uyuku_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "优酷漫画",
+    "fileName": "pp127_m_ykmh_com.js",
+    "key": "pp127_m_ykmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "依依漫画",
+    "fileName": "pp128_m_yiyimanhua_com.js",
+    "key": "pp128_m_yiyimanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "侠漫画",
+    "fileName": "pp129_m_xiamh_com.js",
+    "key": "pp129_m_xiamh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "倾城漫画",
+    "fileName": "pp130_m_mhba123_com.js",
+    "key": "pp130_m_mhba123_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "倾城漫画",
+    "fileName": "pp131_m_xianman123_com.js",
+    "key": "pp131_m_xianman123_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "倾城漫画（PC）",
+    "fileName": "pp132_www_mhba123_com.js",
+    "key": "pp132_www_mhba123_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "倾城漫画（PC）",
+    "fileName": "pp133_www_xianman123_com.js",
+    "key": "pp133_www_xianman123_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "催漫漫画",
+    "fileName": "pp134_www_cuimanhua_com.js",
+    "key": "pp134_www_cuimanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "催漫漫画",
+    "fileName": "pp135_www_cuimh_com.js",
+    "key": "pp135_www_cuimh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "僵尸王漫画",
+    "fileName": "pp136_www_jswvip_net.js",
+    "key": "pp136_www_jswvip_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "免费漫画全集（APP）",
+    "fileName": "pp137_c_myshanxun_com.js",
+    "key": "pp137_c_myshanxun_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "免费漫画全集（APP）",
+    "fileName": "pp138_www_yzpai_cn.js",
+    "key": "pp138_www_yzpai_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "免费看韩漫（H漫）",
+    "fileName": "pp139_m_svipmh_com.js",
+    "key": "pp139_m_svipmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "全本漫画",
+    "fileName": "pp140_www_zhichengxuan_com.js",
+    "key": "pp140_www_zhichengxuan_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "八极漫画",
+    "fileName": "pp141_www_8jj_com.js",
+    "key": "pp141_www_8jj_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "六漫画",
+    "fileName": "pp142_m_liumanhua_com.js",
+    "key": "pp142_m_liumanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "再漫画",
+    "fileName": "pp143_manhua_zaimanhua_com.js",
+    "key": "pp143_manhua_zaimanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "冰氪漫画",
+    "fileName": "pp144_m_icekr_com.js",
+    "key": "pp144_m_icekr_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "冷月漫画",
+    "fileName": "pp145_9000w_com.js",
+    "key": "pp145_9000w_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "凤凰动漫",
+    "fileName": "pp146_dm_ifeng_com.js",
+    "key": "pp146_dm_ifeng_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "前未漫画",
+    "fileName": "pp147_m_qianwee_com.js",
+    "key": "pp147_m_qianwee_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "动漫之家",
+    "fileName": "pp148_m_dmzj_com.js",
+    "key": "pp148_m_dmzj_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "动漫之家v1（APP）",
+    "fileName": "pp149_api_dmzj_com.js",
+    "key": "pp149_api_dmzj_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "动漫之家v2（APP）",
+    "fileName": "pp150_v2_api_dmzj_com.js",
+    "key": "pp150_v2_api_dmzj_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "动漫之家v3（APP）",
+    "fileName": "pp151_v3api_dmzj_com.js",
+    "key": "pp151_v3api_dmzj_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "动漫之家（APP）",
+    "fileName": "pp152_sacg_dmzj_com.js",
+    "key": "pp152_sacg_dmzj_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "动漫之家（PC）",
+    "fileName": "pp153_www_dmzj_com.js",
+    "key": "pp153_www_dmzj_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "动漫啦",
+    "fileName": "pp154_www_dongman_la.js",
+    "key": "pp154_www_dongman_la",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "动漫屋",
+    "fileName": "pp155_m_dm5_com.js",
+    "key": "pp155_m_dm5_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "动漫屋",
+    "fileName": "pp156_m_dm5_com.js",
+    "key": "pp156_m_dm5_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "动漫星空",
+    "fileName": "pp157_acg_gamersky_com.js",
+    "key": "pp157_acg_gamersky_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "包子漫画",
+    "fileName": "pp158_cn_webmota_com.js",
+    "key": "pp158_cn_webmota_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "卡拉漫画",
+    "fileName": "pp159_www_kalamanhua_com.js",
+    "key": "pp159_www_kalamanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "卡拉漫画",
+    "fileName": "pp160_www_kalamhw_com.js",
+    "key": "pp160_www_kalamhw_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "卡推漫画",
+    "fileName": "pp161_m_700mh_com.js",
+    "key": "pp161_m_700mh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "发发漫画",
+    "fileName": "pp162_m_fafamh_com.js",
+    "key": "pp162_m_fafamh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "受漫画",
+    "fileName": "pp163_m_shoumanhua_com.js",
+    "key": "pp163_m_shoumanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "古风漫画",
+    "fileName": "pp164_m_gufengmh8_com.js",
+    "key": "pp164_m_gufengmh8_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "古风漫画",
+    "fileName": "pp165_www_gfmh_app.js",
+    "key": "pp165_www_gfmh_app",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "古风漫画（PC）",
+    "fileName": "pp166_www_gufengmh8_com.js",
+    "key": "pp166_www_gufengmh8_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "叮当漫画",
+    "fileName": "pp167_m_dingdangmh_com.js",
+    "key": "pp167_m_dingdangmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "可乐漫画（H漫）",
+    "fileName": "pp168_www_kelemh_com.js",
+    "key": "pp168_www_kelemh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "可漫画",
+    "fileName": "pp169_www_dmanhua_com.js",
+    "key": "pp169_www_dmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "可米酷（正版）",
+    "fileName": "pp170_comicool_cn.js",
+    "key": "pp170_comicool_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "呆哥哥",
+    "fileName": "pp171_www_daigege_com.js",
+    "key": "pp171_www_daigege_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "咚漫",
+    "fileName": "pp172_m_dongmanmanhua_cn.js",
+    "key": "pp172_m_dongmanmanhua_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "咚漫（PC）",
+    "fileName": "pp173_www_dongmanmanhua_cn.js",
+    "key": "pp173_www_dongmanmanhua_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "咪咕动漫",
+    "fileName": "pp174_m_migudm_cn.js",
+    "key": "pp174_m_migudm_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "咪咕动漫（正版）",
+    "fileName": "pp175_m_migudm_cn.js",
+    "key": "pp175_m_migudm_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "品悦漫画",
+    "fileName": "pp176_m_pinmh_com.js",
+    "key": "pp176_m_pinmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "哆哩漫画",
+    "fileName": "pp177_limimh_com.js",
+    "key": "pp177_limimh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "哔哩漫画（正版）",
+    "fileName": "pp178_manga_bilibili_com.js",
+    "key": "pp178_manga_bilibili_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "哩咔漫画",
+    "fileName": "pp179_www_likamanhua_com.js",
+    "key": "pp179_www_likamanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "啵乐漫画",
+    "fileName": "pp180_fu8_life.js",
+    "key": "pp180_fu8_life",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "喜漫漫画（H漫）",
+    "fileName": "pp181_www_favcomic_com.js",
+    "key": "pp181_www_favcomic_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "喵趣漫画",
+    "fileName": "pp182_www_miaoqumh_org.js",
+    "key": "pp182_www_miaoqumh_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "嘀嗒漫画（H漫）",
+    "fileName": "pp183_didamanhua_com.js",
+    "key": "pp183_didamanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "嘿嘿漫画（H漫）",
+    "fileName": "pp184_www_hhmh_cyou.js",
+    "key": "pp184_www_hhmh_cyou",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "国人漫画",
+    "fileName": "pp185_m_grmanhua_com.js",
+    "key": "pp185_m_grmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "国漫OACG（正版）",
+    "fileName": "pp186_comic_oacg_cn.js",
+    "key": "pp186_comic_oacg_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "国漫吧",
+    "fileName": "pp187_m_guoman8_cc.js",
+    "key": "pp187_m_guoman8_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "国漫吧（PC）",
+    "fileName": "pp188_www_guoman8_cc.js",
+    "key": "pp188_www_guoman8_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "图库漫画",
+    "fileName": "pp189_www_tuku_cc.js",
+    "key": "pp189_www_tuku_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "土豆漫画",
+    "fileName": "pp190_m_xm124_com.js",
+    "key": "pp190_m_xm124_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "土豆漫画（PC）",
+    "fileName": "pp191_www_xm124_com.js",
+    "key": "pp191_www_xm124_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "土豪漫画",
+    "fileName": "pp192_m_tohomh123_com.js",
+    "key": "pp192_m_tohomh123_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "土豪漫画",
+    "fileName": "pp193_m_tuhao456_com.js",
+    "key": "pp193_m_tuhao456_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "土豪漫画",
+    "fileName": "pp194_m_tuhaomh_com.js",
+    "key": "pp194_m_tuhaomh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "土豪漫画网",
+    "fileName": "pp195_m_toho123_com.js",
+    "key": "pp195_m_toho123_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "土豪漫画网",
+    "fileName": "pp196_www_larton_cn.js",
+    "key": "pp196_www_larton_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "土豪漫画网（PC）",
+    "fileName": "pp197_www_toho123_com.js",
+    "key": "pp197_www_toho123_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "土豪漫画（PC）",
+    "fileName": "pp198_tuhao456_com.js",
+    "key": "pp198_tuhao456_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "塔多漫画",
+    "fileName": "pp199_m_taduo_net.js",
+    "key": "pp199_m_taduo_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "壹壹漫画",
+    "fileName": "pp200_m_11dmh_com.js",
+    "key": "pp200_m_11dmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "多多漫画",
+    "fileName": "pp201_m_duoduomh_com.js",
+    "key": "pp201_m_duoduomh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "多多漫画（APP）",
+    "fileName": "pp202_api_duoduomh_1a3_net.js",
+    "key": "pp202_api_duoduomh_1a3_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "多漫吧",
+    "fileName": "pp203_www_duomanba_com.js",
+    "key": "pp203_www_duomanba_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "多看漫画",
+    "fileName": "pp204_www_duokanmh_com.js",
+    "key": "pp204_www_duokanmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "夜斗漫画（H漫）",
+    "fileName": "pp205_www_yato_cc.js",
+    "key": "pp205_www_yato_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "大树漫画",
+    "fileName": "pp206_www_dashumanhua_com.js",
+    "key": "pp206_www_dashumanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "大猫漫画（H漫）",
+    "fileName": "pp207_hanman_cyou.js",
+    "key": "pp207_hanman_cyou",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "大角虫（APP）",
+    "fileName": "pp208_dajiaochong_517w_com.js",
+    "key": "pp208_dajiaochong_517w_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "大角虫（PC）",
+    "fileName": "pp209_www_dajiaochongmanhua_com.js",
+    "key": "pp209_www_dajiaochongmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "大角虫（正版）",
+    "fileName": "pp210_m_dajiaochongmanhua_com.js",
+    "key": "pp210_m_dajiaochongmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "大角虫（正版）",
+    "fileName": "pp211_www_dajiaochongmanhua_com.js",
+    "key": "pp211_www_dajiaochongmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "大魔兔",
+    "fileName": "pp212_www_damotu_com.js",
+    "key": "pp212_www_damotu_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "天天看漫画",
+    "fileName": "pp213_www_ttkmh_com.js",
+    "key": "pp213_www_ttkmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "头牌漫画（H漫）",
+    "fileName": "pp214_www_tptoon_com.js",
+    "key": "pp214_www_tptoon_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "奇妙漫画",
+    "fileName": "pp215_www_qimiaomh_com.js",
+    "key": "pp215_www_qimiaomh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "奇客漫（H漫）",
+    "fileName": "pp216_www_qikeman_com.js",
+    "key": "pp216_www_qikeman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "奇漫屋",
+    "fileName": "pp217_m_6manhua6_com.js",
+    "key": "pp217_m_6manhua6_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "奇热漫画（正版）",
+    "fileName": "pp218_m_qiremanhua_com.js",
+    "key": "pp218_m_qiremanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "奇葩漫画",
+    "fileName": "pp219_www_qipamh_com.js",
+    "key": "pp219_www_qipamh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "奈斯漫画",
+    "fileName": "pp220_www_nicemh_com.js",
+    "key": "pp220_www_nicemh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "奶牛韩漫（H漫）",
+    "fileName": "pp221_www_nnmanhua_top.js",
+    "key": "pp221_www_nnmanhua_top",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "好好漫画",
+    "fileName": "pp222_www_haohao25_com.js",
+    "key": "pp222_www_haohao25_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "好通漫",
+    "fileName": "pp223_haotoon_com_cn.js",
+    "key": "pp223_haotoon_com_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "如漫画",
+    "fileName": "pp224_m_rumanhua2_com.js",
+    "key": "pp224_m_rumanhua2_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "如漫画网",
+    "fileName": "pp225_m_rumanhua_org.js",
+    "key": "pp225_m_rumanhua_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "妮妮漫画",
+    "fileName": "pp226_ninimh_com.js",
+    "key": "pp226_ninimh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "威特漫画",
+    "fileName": "pp227_ccc_zs520ds_cn.js",
+    "key": "pp227_ccc_zs520ds_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "嬉皮漫画",
+    "fileName": "pp228_m_hipmh_com.js",
+    "key": "pp228_m_hipmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "学外漫画",
+    "fileName": "pp229_www_xuewailx_com.js",
+    "key": "pp229_www_xuewailx_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "小爱漫画",
+    "fileName": "pp230_m_xiaoaimanhua_com.js",
+    "key": "pp230_m_xiaoaimanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "小猪漫画",
+    "fileName": "pp231_m_pigmh_com.js",
+    "key": "pp231_m_pigmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "小白漫画",
+    "fileName": "pp232_www_xiaobaimh_com.js",
+    "key": "pp232_www_xiaobaimh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "崩坏3漫画",
+    "fileName": "pp233_comic_bh3_com.js",
+    "key": "pp233_comic_bh3_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "巴卡漫画（H漫）",
+    "fileName": "pp234_baka3_cfd.js",
+    "key": "pp234_baka3_cfd",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "巴卡漫画（H漫）",
+    "fileName": "pp235_bakamh_ru.js",
+    "key": "pp235_bakamh_ru",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "布卡漫画",
+    "fileName": "pp236_www_bukamh_com.js",
+    "key": "pp236_www_bukamh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "布卡漫画（PC）",
+    "fileName": "pp237_www_buka_cn.js",
+    "key": "pp237_www_buka_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "布卡漫画（正版）",
+    "fileName": "pp238_m_buka_cn.js",
+    "key": "pp238_m_buka_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "开心漫画",
+    "fileName": "pp239_www_kaixinman_com.js",
+    "key": "pp239_www_kaixinman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "开心看漫画（H漫）",
+    "fileName": "pp240_www_kxkmh4_com.js",
+    "key": "pp240_www_kxkmh4_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "彼阅漫画",
+    "fileName": "pp241_m_bymanhua_com.js",
+    "key": "pp241_m_bymanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "彼阅漫画（PC）",
+    "fileName": "pp242_www_bymanhua_com.js",
+    "key": "pp242_www_bymanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "得意漫画",
+    "fileName": "pp243_mh_dymanhua_com.js",
+    "key": "pp243_mh_dymanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "微博动漫（APP）",
+    "fileName": "pp244_apiwap_vcomic_com.js",
+    "key": "pp244_apiwap_vcomic_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "微博动漫（正版）",
+    "fileName": "pp245_manhua_weibo_com.js",
+    "key": "pp245_manhua_weibo_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "忆漫画",
+    "fileName": "pp246_m_yimmh_com.js",
+    "key": "pp246_m_yimmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "快看漫画（APP）",
+    "fileName": "pp247_api_kkmh_com.js",
+    "key": "pp247_api_kkmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "快看漫画（正版）",
+    "fileName": "pp248_m_kuaikanmanhua_com.js",
+    "key": "pp248_m_kuaikanmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "快看漫画（正版）",
+    "fileName": "pp249_www_kuaikanmanhua_com.js",
+    "key": "pp249_www_kuaikanmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "思思漫画",
+    "fileName": "pp250_m_sisimanhua_com.js",
+    "key": "pp250_m_sisimanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "恋爱漫画",
+    "fileName": "pp251_m_lianaimh_com.js",
+    "key": "pp251_m_lianaimh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "悠闲漫画",
+    "fileName": "pp252_m_yxtun_com.js",
+    "key": "pp252_m_yxtun_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "憨憨的漫画",
+    "fileName": "pp253_m_hanhande_net.js",
+    "key": "pp253_m_hanhande_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "憨憨的漫画",
+    "fileName": "pp254_m_hhdmh_net.js",
+    "key": "pp254_m_hhdmh_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "我爱漫画",
+    "fileName": "pp255_www_woimh_com.js",
+    "key": "pp255_www_woimh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "我要去漫画",
+    "fileName": "pp256_www_517manhua_com.js",
+    "key": "pp256_www_517manhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "扑飞漫画",
+    "fileName": "pp257_m_pufei8_com.js",
+    "key": "pp257_m_pufei8_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "拷贝漫画",
+    "fileName": "pp258_copymanga_com.js",
+    "key": "pp258_copymanga_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "拷贝漫画（APP）",
+    "fileName": "pp259_copymanga_com.js",
+    "key": "pp259_copymanga_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "掌阅漫画（APP）",
+    "fileName": "pp260_resource_cm233_com.js",
+    "key": "pp260_resource_cm233_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "掌阅漫画（PC）",
+    "fileName": "pp261_cm233_com.js",
+    "key": "pp261_cm233_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "掌阅漫画（正版）",
+    "fileName": "pp262_m_cm233_com.js",
+    "key": "pp262_m_cm233_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "搜动漫",
+    "fileName": "pp263_m_soudongman_com.js",
+    "key": "pp263_m_soudongman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "搜漫",
+    "fileName": "pp264_www_hisoman_com.js",
+    "key": "pp264_www_hisoman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "新新漫画",
+    "fileName": "pp265_www_177mh_net.js",
+    "key": "pp265_www_177mh_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "新漫画",
+    "fileName": "pp266_xapi_xinmanhua_net.js",
+    "key": "pp266_xapi_xinmanhua_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "无敌漫画",
+    "fileName": "pp267_m_55dmh_com.js",
+    "key": "pp267_m_55dmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "无限动漫",
+    "fileName": "pp268_comic_dreamsinfo_cn.js",
+    "key": "pp268_comic_dreamsinfo_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "日日漫画",
+    "fileName": "pp269_ririmh_com.js",
+    "key": "pp269_ririmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "日漫之家（H漫）",
+    "fileName": "pp270_www_rimanzhijia_com.js",
+    "key": "pp270_www_rimanzhijia_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "日韩漫画（H漫）",
+    "fileName": "pp271_m_rihanmh_cc.js",
+    "key": "pp271_m_rihanmh_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "旧城漫画",
+    "fileName": "pp272_www_jc2007_com.js",
+    "key": "pp272_www_jc2007_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "晴天漫画",
+    "fileName": "pp273_m_zxmh_net.js",
+    "key": "pp273_m_zxmh_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "暴走漫画",
+    "fileName": "pp274_baozoumanhua_com.js",
+    "key": "pp274_baozoumanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "最次元",
+    "fileName": "pp275_zcymh_com.js",
+    "key": "pp275_zcymh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "有妖气（APP）",
+    "fileName": "pp276_app_u17_com.js",
+    "key": "pp276_app_u17_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "有妖气（正版）",
+    "fileName": "pp277_m_u17_com.js",
+    "key": "pp277_m_u17_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "木马动漫",
+    "fileName": "pp278_omyschool_com.js",
+    "key": "pp278_omyschool_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "本子漫画",
+    "fileName": "pp279_www_399bz_com.js",
+    "key": "pp279_www_399bz_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "来漫画",
+    "fileName": "pp280_m_comemh8_com.js",
+    "key": "pp280_m_comemh8_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "来漫画网",
+    "fileName": "pp281_m_laimanhua_org.js",
+    "key": "pp281_m_laimanhua_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "来漫画（PC）",
+    "fileName": "pp282_www_laimanhua88_com.js",
+    "key": "pp282_www_laimanhua88_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "松子漫画",
+    "fileName": "pp283_songzimanhua_com.js",
+    "key": "pp283_songzimanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "松鼠漫画",
+    "fileName": "pp284_zhongq_net.js",
+    "key": "pp284_zhongq_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "极速漫画",
+    "fileName": "pp285_m_1kkk_com.js",
+    "key": "pp285_m_1kkk_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "极速漫画",
+    "fileName": "pp286_m_1kkk_com.js",
+    "key": "pp286_m_1kkk_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "极速漫画（PC）",
+    "fileName": "pp287_www_1kkk_com.js",
+    "key": "pp287_www_1kkk_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "极速漫画（PC）",
+    "fileName": "pp288_www_1kkk_com.js",
+    "key": "pp288_www_1kkk_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "梦游漫画",
+    "fileName": "pp289_www_mymhh_com.js",
+    "key": "pp289_www_mymhh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "梦游漫画（H漫）",
+    "fileName": "pp290_www_mymhh_com.js",
+    "key": "pp290_www_mymhh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "楠楠漫画",
+    "fileName": "pp291_nnmh_info.js",
+    "key": "pp291_nnmh_info",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "次元漫",
+    "fileName": "pp292_ciyuanman_com.js",
+    "key": "pp292_ciyuanman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "次元漫画",
+    "fileName": "pp293_2cycomic_com.js",
+    "key": "pp293_2cycomic_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "欢乐漫画",
+    "fileName": "pp294_m_0a1t_com.js",
+    "key": "pp294_m_0a1t_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "正规漫画",
+    "fileName": "pp295_mh_zg_7qh_net.js",
+    "key": "pp295_mh_zg_7qh_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "武侠漫画",
+    "fileName": "pp296_m_wuxiamh_com.js",
+    "key": "pp296_m_wuxiamh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "歪歪漫画",
+    "fileName": "pp297_m_waiwaimhx_com.js",
+    "key": "pp297_m_waiwaimhx_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "歪歪漫画（H漫）",
+    "fileName": "pp298_www_caisemh_com.js",
+    "key": "pp298_www_caisemh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "毒牙漫画",
+    "fileName": "pp299_www_duya_cc.js",
+    "key": "pp299_www_duya_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "汉化吧",
+    "fileName": "pp300_www_hanhuaba_com.js",
+    "key": "pp300_www_hanhuaba_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "汤圆漫画（正版）",
+    "fileName": "pp301_manhua_itangyuan_com.js",
+    "key": "pp301_manhua_itangyuan_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "沐沐漫画",
+    "fileName": "pp302_www_talkmanhua_com.js",
+    "key": "pp302_www_talkmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "泰拉记事社",
+    "fileName": "pp303_terra_historicus_hypergryph_.js",
+    "key": "pp303_terra_historicus_hypergryph_",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "海猫吧",
+    "fileName": "pp304_www_haimaoba_com.js",
+    "key": "pp304_www_haimaoba_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "滴滴漫画网",
+    "fileName": "pp305_txydd_com.js",
+    "key": "pp305_txydd_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "滴漫吧（H漫）",
+    "fileName": "pp306_www_dimanba_com.js",
+    "key": "pp306_www_dimanba_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫圈子",
+    "fileName": "pp307_www_9mqz_com.js",
+    "key": "pp307_www_9mqz_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫士多",
+    "fileName": "pp308_manshiduo_org.js",
+    "key": "pp308_manshiduo_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫外音",
+    "fileName": "pp309_m_manwaiyin_com.js",
+    "key": "pp309_m_manwaiyin_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫客栈",
+    "fileName": "pp310_www_mkzhan_com.js",
+    "key": "pp310_www_mkzhan_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫客栈（APP）",
+    "fileName": "pp311_comic_mkzhan_com.js",
+    "key": "pp311_comic_mkzhan_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫客栈（正版）",
+    "fileName": "pp312_www_mkzhan_com.js",
+    "key": "pp312_www_mkzhan_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫小肆（H漫）",
+    "fileName": "pp313_www_pknbc_com.js",
+    "key": "pp313_www_pknbc_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫本",
+    "fileName": "pp314_www_manben_com.js",
+    "key": "pp314_www_manben_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫漫820",
+    "fileName": "pp315_www_mm820_com.js",
+    "key": "pp315_www_mm820_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫漫漫画（PC）",
+    "fileName": "pp316_www_manmanapp_com.js",
+    "key": "pp316_www_manmanapp_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫漫漫画（正版）",
+    "fileName": "pp317_m_manmanapp_com.js",
+    "key": "pp317_m_manmanapp_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫漫睇",
+    "fileName": "pp318_m_manmantai_com.js",
+    "key": "pp318_m_manmantai_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画123",
+    "fileName": "pp319_m_manhua123_net.js",
+    "key": "pp319_m_manhua123_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画123",
+    "fileName": "pp320_m_otzyx_com.js",
+    "key": "pp320_m_otzyx_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画1234",
+    "fileName": "pp321_m_wmh1234_com.js",
+    "key": "pp321_m_wmh1234_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画1234",
+    "fileName": "pp322_www_mh1234_com.js",
+    "key": "pp322_www_mh1234_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画160",
+    "fileName": "pp323_m_mh160_co.js",
+    "key": "pp323_m_mh160_co",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画160",
+    "fileName": "pp324_m_mh160mh_com.js",
+    "key": "pp324_m_mh160mh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画456",
+    "fileName": "pp325_m_manhua456_com.js",
+    "key": "pp325_m_manhua456_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画Love",
+    "fileName": "pp326_vip_php06_com.js",
+    "key": "pp326_vip_php06_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画Love（PC）",
+    "fileName": "pp327_www_php06_com.js",
+    "key": "pp327_www_php06_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画之家",
+    "fileName": "pp328_www_mhzj54_com.js",
+    "key": "pp328_www_mhzj54_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画之家",
+    "fileName": "pp329_www_manhuahome_com.js",
+    "key": "pp329_www_manhuahome_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画人",
+    "fileName": "pp330_www_manhuaren_com.js",
+    "key": "pp330_www_manhuaren_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画全集（APP）",
+    "fileName": "pp331_manhua_qiyunet_top.js",
+    "key": "pp331_manhua_qiyunet_top",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画台",
+    "fileName": "pp332_m_manhuatai_com.js",
+    "key": "pp332_m_manhuatai_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画台（APP）",
+    "fileName": "pp333_getconfig_globalapi_yyhao_co.js",
+    "key": "pp333_getconfig_globalapi_yyhao_co",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画吧",
+    "fileName": "pp334_m_dmhua8_com.js",
+    "key": "pp334_m_dmhua8_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画吧",
+    "fileName": "pp335_m_mhba_cc.js",
+    "key": "pp335_m_mhba_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画吧网",
+    "fileName": "pp336_www_manhuaba_com.js",
+    "key": "pp336_www_manhuaba_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画吧（PC）",
+    "fileName": "pp337_www_manhuaba_cc.js",
+    "key": "pp337_www_manhuaba_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "漫画呗",
+    "fileName": "pp338_m_manhuabei_com.js",
+    "key": "pp338_m_manhuabei_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画呗（PC）",
+    "fileName": "pp339_www_manhuabei_com.js",
+    "key": "pp339_www_manhuabei_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画哥",
+    "fileName": "pp340_m_manhuag_com.js",
+    "key": "pp340_m_manhuag_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画园漫画",
+    "fileName": "pp341_m_magayuan_com.js",
+    "key": "pp341_m_magayuan_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画堆",
+    "fileName": "pp342_m_manhuadui_com.js",
+    "key": "pp342_m_manhuadui_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画堆（PC）",
+    "fileName": "pp343_www_manhuadui_com.js",
+    "key": "pp343_www_manhuadui_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画大全",
+    "fileName": "pp344_m_yueman123_cc.js",
+    "key": "pp344_m_yueman123_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画大全",
+    "fileName": "pp345_www_yueman1_cc.js",
+    "key": "pp345_www_yueman1_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画大湿（H漫）",
+    "fileName": "pp346_mhds6_com.js",
+    "key": "pp346_mhds6_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画天堂",
+    "fileName": "pp347_www_manhuatt_com.js",
+    "key": "pp347_www_manhuatt_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画客",
+    "fileName": "pp348_yumanhua_com.js",
+    "key": "pp348_yumanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画居",
+    "fileName": "pp349_m_manhuaju_com.js",
+    "key": "pp349_m_manhuaju_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画屋",
+    "fileName": "pp350_www_mh5_xyz.js",
+    "key": "pp350_www_mh5_xyz",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画屋网",
+    "fileName": "pp351_www_mhw1_com.js",
+    "key": "pp351_www_mhw1_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画库",
+    "fileName": "pp352_www_manhuaku_com_cn.js",
+    "key": "pp352_www_manhuaku_com_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画星球",
+    "fileName": "pp353_www_comichare_com.js",
+    "key": "pp353_www_comichare_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画楼",
+    "fileName": "pp354_www_manhualou_com.js",
+    "key": "pp354_www_manhualou_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画殿",
+    "fileName": "pp355_m_manhuadian_com.js",
+    "key": "pp355_m_manhuadian_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画殿",
+    "fileName": "pp356_m_manhuadian_com.js",
+    "key": "pp356_m_manhuadian_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画淘",
+    "fileName": "pp357_www_manhuatao_com.js",
+    "key": "pp357_www_manhuatao_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "漫画牛",
+    "fileName": "pp358_www_manhua666_cc.js",
+    "key": "pp358_www_manhua666_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画皮",
+    "fileName": "pp359_www_manhuapi_cc.js",
+    "key": "pp359_www_manhuapi_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画皮",
+    "fileName": "pp360_www_manhuapi_com.js",
+    "key": "pp360_www_manhuapi_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画皮网",
+    "fileName": "pp361_www_amanhuapi_net.js",
+    "key": "pp361_www_amanhuapi_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画看",
+    "fileName": "pp362_m_mhkan_com.js",
+    "key": "pp362_m_mhkan_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画看（PC）",
+    "fileName": "pp363_www_mhkan_com.js",
+    "key": "pp363_www_mhkan_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画码",
+    "fileName": "pp364_m_manhuama_com.js",
+    "key": "pp364_m_manhuama_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画码",
+    "fileName": "pp365_m_manhuama_net.js",
+    "key": "pp365_m_manhuama_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画码",
+    "fileName": "pp366_www_manhuama_com.js",
+    "key": "pp366_www_manhuama_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画码（PC）",
+    "fileName": "pp367_www_manhuama_com.js",
+    "key": "pp367_www_manhuama_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画粉",
+    "fileName": "pp368_m_manhuafen_com.js",
+    "key": "pp368_m_manhuafen_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画粉",
+    "fileName": "pp369_www_manhuafen_com.js",
+    "key": "pp369_www_manhuafen_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画粉（PC）",
+    "fileName": "pp370_www_manhuafen_com.js",
+    "key": "pp370_www_manhuafen_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画网",
+    "fileName": "pp371_www_manhua3_com.js",
+    "key": "pp371_www_manhua3_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画羊（APP）",
+    "fileName": "pp372_m_manhuayang_com.js",
+    "key": "pp372_m_manhuayang_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画芯",
+    "fileName": "pp373_m_mhxin_com.js",
+    "key": "pp373_m_mhxin_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "漫画铺",
+    "fileName": "pp374_mip_manhuapu_com.js",
+    "key": "pp374_mip_manhuapu_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画铺（PC）",
+    "fileName": "pp375_www_manhuapu_com.js",
+    "key": "pp375_www_manhuapu_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫画驴",
+    "fileName": "pp376_m_manhualv_com.js",
+    "key": "pp376_m_manhualv_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫番漫画（APP）",
+    "fileName": "pp377_codetest_myfcomic_com.js",
+    "key": "pp377_codetest_myfcomic_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫畫寶",
+    "fileName": "pp378_www_magabao_com.js",
+    "key": "pp378_www_magabao_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫畫狗",
+    "fileName": "pp379_dogemanga_com.js",
+    "key": "pp379_dogemanga_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫畫迷",
+    "fileName": "pp380_www_150mov_com.js",
+    "key": "pp380_www_150mov_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫神漫画",
+    "fileName": "pp381_m_mhkami_com.js",
+    "key": "pp381_m_mhkami_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫蛙",
+    "fileName": "pp382_manwaqj_cc.js",
+    "key": "pp382_manwaqj_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫蛙",
+    "fileName": "pp383_manwaup_cc.js",
+    "key": "pp383_manwaup_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫蛙AI",
+    "fileName": "pp384_manwa_me.js",
+    "key": "pp384_manwa_me",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫蛙TW",
+    "fileName": "pp385_www_manwatw_cc.js",
+    "key": "pp385_www_manwatw_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫蛙漫画",
+    "fileName": "pp386_www_manwamh5_com.js",
+    "key": "pp386_www_manwamh5_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫蛙防走失",
+    "fileName": "pp387_manwaqg_cc.js",
+    "key": "pp387_manwaqg_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫蛙防走失",
+    "fileName": "pp388_manwaur_cc.js",
+    "key": "pp388_manwaur_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "漫趣阁",
+    "fileName": "pp389_www_haokantxt_com.js",
+    "key": "pp389_www_haokantxt_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "潇潇漫画",
+    "fileName": "pp390_www_xiaocunwai_com.js",
+    "key": "pp390_www_xiaocunwai_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "点拉漫画",
+    "fileName": "pp391_www_dianlamh_com.js",
+    "key": "pp391_www_dianlamh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "爱优漫",
+    "fileName": "pp392_m_iyouman_com.js",
+    "key": "pp392_m_iyouman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "爱优漫",
+    "fileName": "pp393_m_kaimanhua_com.js",
+    "key": "pp393_m_kaimanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "爱优漫（APP）",
+    "fileName": "pp394_getconfig_globalapi_yyhao_co.js",
+    "key": "pp394_getconfig_globalapi_yyhao_co",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "爱奇艺漫画（正版）",
+    "fileName": "pp395_www_iqiyi_com.js",
+    "key": "pp395_www_iqiyi_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "爱漫之家",
+    "fileName": "pp396_m_17fuman_com.js",
+    "key": "pp396_m_17fuman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "爱漫画",
+    "fileName": "pp397_m_imanhua_in.js",
+    "key": "pp397_m_imanhua_in",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "爱看漫画",
+    "fileName": "pp398_m_ikmhua_com.js",
+    "key": "pp398_m_ikmhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "爱看漫画网",
+    "fileName": "pp399_wap_65dm_com.js",
+    "key": "pp399_wap_65dm_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "爱看漫（APP）",
+    "fileName": "pp400_ymcdnyfqdapp_ikmmh_com.js",
+    "key": "pp400_ymcdnyfqdapp_ikmmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "爱看韩漫（H漫）",
+    "fileName": "pp401_www_aikanhanman_com.js",
+    "key": "pp401_www_aikanhanman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "爱米推漫画",
+    "fileName": "pp402_m_imitui_com.js",
+    "key": "pp402_m_imitui_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "爱米推漫画（PC）",
+    "fileName": "pp403_www_imitui_com.js",
+    "key": "pp403_www_imitui_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "爱飒漫画（PC）",
+    "fileName": "pp404_www_isamanhua_com.js",
+    "key": "pp404_www_isamanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "爱飒漫画（正版）",
+    "fileName": "pp405_m_isamanhua_com.js",
+    "key": "pp405_m_isamanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "特漫网",
+    "fileName": "pp406_38te_com.js",
+    "key": "pp406_38te_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "特漫网",
+    "fileName": "pp407_www_17te_com.js",
+    "key": "pp407_www_17te_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "狂人漫画",
+    "fileName": "pp408_m_krmanhua_com.js",
+    "key": "pp408_m_krmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "独漫画",
+    "fileName": "pp409_m_dumanhhua_com.js",
+    "key": "pp409_m_dumanhhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "猎奇漫画",
+    "fileName": "pp410_www_lieqiman_com.js",
+    "key": "pp410_www_lieqiman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "猕猴桃漫画",
+    "fileName": "pp411_manwanu_cc.js",
+    "key": "pp411_manwanu_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "猕猴桃漫画",
+    "fileName": "pp412_manwayy_cc.js",
+    "key": "pp412_manwayy_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "猪猪漫画",
+    "fileName": "pp413_www_zhuzhumh_com.js",
+    "key": "pp413_www_zhuzhumh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "猫爪漫画（APP）",
+    "fileName": "pp414_cartoon_novel_jjmh882_cn.js",
+    "key": "pp414_cartoon_novel_jjmh882_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "瓜子漫画",
+    "fileName": "pp415_www_guazimanhua_com.js",
+    "key": "pp415_www_guazimanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "番木瓜漫画",
+    "fileName": "pp416_www_1fbm_com.js",
+    "key": "pp416_www_1fbm_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "百合会",
+    "fileName": "pp417_www_yamibo_com.js",
+    "key": "pp417_www_yamibo_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "皑雪漫画（H漫）",
+    "fileName": "pp418_mh_ixacg_top.js",
+    "key": "pp418_mh_ixacg_top",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "皮皮漫画",
+    "fileName": "pp419_www_pipimanhua_com.js",
+    "key": "pp419_www_pipimanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "皮糖漫画（H漫）",
+    "fileName": "pp420_www_ptcomic_com.js",
+    "key": "pp420_www_ptcomic_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "看了硬漫画（H漫）",
+    "fileName": "pp421_www_youmamh_com.js",
+    "key": "pp421_www_youmamh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "看妹子漫画",
+    "fileName": "pp422_www_kanmeizi_cc.js",
+    "key": "pp422_www_kanmeizi_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "看漫画",
+    "fileName": "pp423_m_kanman_com.js",
+    "key": "pp423_m_kanman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "看漫画啦",
+    "fileName": "pp424_www_kanmanhuala_org.js",
+    "key": "pp424_www_kanmanhuala_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "看漫畫",
+    "fileName": "pp425_www_k886_net.js",
+    "key": "pp425_www_k886_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "看漫社",
+    "fileName": "pp426_www_kanmanshe_com.js",
+    "key": "pp426_www_kanmanshe_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "知音漫客",
+    "fileName": "pp427_m_zymk_cn.js",
+    "key": "pp427_m_zymk_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "知音漫客（APP）",
+    "fileName": "pp428_api_zymk_cn.js",
+    "key": "pp428_api_zymk_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "知音漫客（APP）",
+    "fileName": "pp429_m_zymk_cn.js",
+    "key": "pp429_m_zymk_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "知音漫客（正版）",
+    "fileName": "pp430_m_zymk_cn.js",
+    "key": "pp430_m_zymk_cn",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "神奇漫画",
+    "fileName": "pp431_sqmh_app.js",
+    "key": "pp431_sqmh_app",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "神漫画",
+    "fileName": "pp432_m_taomanhua_com.js",
+    "key": "pp432_m_taomanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "神漫画",
+    "fileName": "pp433_www_taomanhua_com.js",
+    "key": "pp433_www_taomanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "神漫画（APP）",
+    "fileName": "pp434_getconfig_globalapi_yyhao_co.js",
+    "key": "pp434_getconfig_globalapi_yyhao_co",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "秀十八漫画",
+    "fileName": "pp435_mip_xiushiba_com.js",
+    "key": "pp435_mip_xiushiba_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "秀漫网",
+    "fileName": "pp436_zhuishudashi_net.js",
+    "key": "pp436_zhuishudashi_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "笔趣漫画",
+    "fileName": "pp437_www_biqug_org.js",
+    "key": "pp437_www_biqug_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "笔趣漫画",
+    "fileName": "pp438_biqug_org.js",
+    "key": "pp438_biqug_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "笔趣阁漫画",
+    "fileName": "pp439_www_23biquge_com.js",
+    "key": "pp439_www_23biquge_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "笨狗漫画",
+    "fileName": "pp440_m_bengou_co.js",
+    "key": "pp440_m_bengou_co",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "第一韩漫（H漫）",
+    "fileName": "pp441_www_xstoon_com.js",
+    "key": "pp441_www_xstoon_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "粉丝漫画",
+    "fileName": "pp442_h5_yxtun_com.js",
+    "key": "pp442_h5_yxtun_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "精品漫画",
+    "fileName": "pp443_m_bjzf_org.js",
+    "key": "pp443_m_bjzf_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "糖心漫画",
+    "fileName": "pp444_tangxin666_net.js",
+    "key": "pp444_tangxin666_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "红豆漫画（APP）",
+    "fileName": "pp445_39_105_15_250.js",
+    "key": "pp445_39_105_15_250",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "纸盒漫画",
+    "fileName": "pp446_www_yi40_com.js",
+    "key": "pp446_www_yi40_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "绅士韩漫（H漫）",
+    "fileName": "pp447_www_shenmh_top.js",
+    "key": "pp447_www_shenmh_top",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "经典韩漫（H漫）",
+    "fileName": "pp448_jingdianhanman_com.js",
+    "key": "pp448_jingdianhanman_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "美女漫画",
+    "fileName": "pp449_mm2_shazi8_com.js",
+    "key": "pp449_mm2_shazi8_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "羞羞漫画",
+    "fileName": "pp450_www_xiuxmanhua_com.js",
+    "key": "pp450_www_xiuxmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "聚合漫画屋",
+    "fileName": "pp451_www_52hah_com.js",
+    "key": "pp451_www_52hah_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "肉漫画",
+    "fileName": "pp452_www_roumh_com.js",
+    "key": "pp452_www_roumh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "腐漫画",
+    "fileName": "pp453_mh_fmhua_com.js",
+    "key": "pp453_mh_fmhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "腐漫画",
+    "fileName": "pp454_www_fumanhua2_com.js",
+    "key": "pp454_www_fumanhua2_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "腐漫画",
+    "fileName": "pp455_www_fumanhua2_com.js",
+    "key": "pp455_www_fumanhua2_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "腐漫画A",
+    "fileName": "pp456_www_fmhuaaa_net.js",
+    "key": "pp456_www_fmhuaaa_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "腐漫画（APP）",
+    "fileName": "pp457_app_fmmhua_com.js",
+    "key": "pp457_app_fmmhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "腐漫（H漫）",
+    "fileName": "pp458_www_fumanmanhua_com.js",
+    "key": "pp458_www_fumanmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "腾讯漫画（正版）",
+    "fileName": "pp459_m_ac_qq_com.js",
+    "key": "pp459_m_ac_qq_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "艾米免费漫画",
+    "fileName": "pp460_www_aymry_com.js",
+    "key": "pp460_www_aymry_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "艾米漫画（H漫）",
+    "fileName": "pp461_www_aimimh_com.js",
+    "key": "pp461_www_aimimh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "芝士豪八",
+    "fileName": "pp462_manhua_zsh8_com.js",
+    "key": "pp462_manhua_zsh8_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "草蜢漫画",
+    "fileName": "pp463_www_caomengcc_com.js",
+    "key": "pp463_www_caomengcc_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "菠萝动漫",
+    "fileName": "pp464_www_boluodm_com.js",
+    "key": "pp464_www_boluodm_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "菠萝漫画",
+    "fileName": "pp465_m_muguamh_com.js",
+    "key": "pp465_m_muguamh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "蒂亚漫画",
+    "fileName": "pp466_m_diya1_com.js",
+    "key": "pp466_m_diya1_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "親漫畫",
+    "fileName": "pp467_www_qinmanga_com.js",
+    "key": "pp467_www_qinmanga_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "读漫屋",
+    "fileName": "pp468_m_dumanwu1_com.js",
+    "key": "pp468_m_dumanwu1_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "读漫屋网",
+    "fileName": "pp469_m_dumanwu_org.js",
+    "key": "pp469_m_dumanwu_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "豆腐（APP）",
+    "fileName": "pp470_imgold2_doufu_la.js",
+    "key": "pp470_imgold2_doufu_la",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "超爱看漫",
+    "fileName": "pp471_tmsmh_com.js",
+    "key": "pp471_tmsmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "趣漫吧",
+    "fileName": "pp472_www_qumanba_cc.js",
+    "key": "pp472_www_qumanba_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "追书大师漫画",
+    "fileName": "pp473_www_zhuishudashi_net.js",
+    "key": "pp473_www_zhuishudashi_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "追漫画",
+    "fileName": "pp474_www_ycymh_com.js",
+    "key": "pp474_www_ycymh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "追追漫画（APP）",
+    "fileName": "pp475_api_ilikemanga_com.js",
+    "key": "pp475_api_ilikemanga_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "都市漫画",
+    "fileName": "pp476_m_guofengmh_com.js",
+    "key": "pp476_m_guofengmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "都市漫画（APP）",
+    "fileName": "pp477_apifans_dushimh_com.js",
+    "key": "pp477_apifans_dushimh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "酷漫屋",
+    "fileName": "pp478_m_kuman5_com.js",
+    "key": "pp478_m_kuman5_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 轻脚本"
+  },
+  {
+    "name": "酷漫屋",
+    "fileName": "pp479_m_kuman55_com.js",
+    "key": "pp479_m_kuman55_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "酷漫漫画",
+    "fileName": "pp480_kumanapp_com.js",
+    "key": "pp480_kumanapp_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "酷漫网（正版）",
+    "fileName": "pp481_www_kumanhua_net.js",
+    "key": "pp481_www_kumanhua_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "酷爱漫画",
+    "fileName": "pp482_www_kuimh_com.js",
+    "key": "pp482_www_kuimh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "酷看漫画",
+    "fileName": "pp483_kkwebtoon_com.js",
+    "key": "pp483_kkwebtoon_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "酷看漫画",
+    "fileName": "pp484_www_kukanmanhua_com.js",
+    "key": "pp484_www_kukanmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "酷米漫画",
+    "fileName": "pp485_n_kimlulu_com.js",
+    "key": "pp485_n_kimlulu_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "野蛮漫画",
+    "fileName": "pp486_yemancomic_com.js",
+    "key": "pp486_yemancomic_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "阿吧漫画（H漫）",
+    "fileName": "pp487_www_abamh_top.js",
+    "key": "pp487_www_abamh_top",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "雪之漫画",
+    "fileName": "pp488_m_xuemh_com.js",
+    "key": "pp488_m_xuemh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "雪儿漫画",
+    "fileName": "pp489_m_xuermh_com.js",
+    "key": "pp489_m_xuermh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "雪梨漫画",
+    "fileName": "pp490_m_nxueli_com.js",
+    "key": "pp490_m_nxueli_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "非常爱漫",
+    "fileName": "pp491_m_veryim_com.js",
+    "key": "pp491_m_veryim_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "非常爱漫（PC）",
+    "fileName": "pp492_www_veryimapp_com.js",
+    "key": "pp492_www_veryimapp_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "非麻瓜漫画",
+    "fileName": "pp493_cqxzyedu_com.js",
+    "key": "pp493_cqxzyedu_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "非麻瓜漫画",
+    "fileName": "pp494_www_fmgmh_com.js",
+    "key": "pp494_www_fmgmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "靠谱漫画",
+    "fileName": "pp495_www_nadu8_com.js",
+    "key": "pp495_www_nadu8_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "韩国污漫画",
+    "fileName": "pp496_wuman_org.js",
+    "key": "pp496_wuman_org",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "韩漫之家（H漫）",
+    "fileName": "pp497_www_hdmanhua_com.js",
+    "key": "pp497_www_hdmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "韩漫免费看（H漫）",
+    "fileName": "pp498_www_hanmanmianfei_net.js",
+    "key": "pp498_www_hanmanmianfei_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "韩漫吧",
+    "fileName": "pp499_m_hmba_vip.js",
+    "key": "pp499_m_hmba_vip",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "韩漫吧",
+    "fileName": "pp500_www_qumanba_cc.js",
+    "key": "pp500_www_qumanba_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 纯规则"
+  },
+  {
+    "name": "韩漫大全",
+    "fileName": "pp501_www_hanmandq_com.js",
+    "key": "pp501_www_hanmandq_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "韩漫库（H漫）",
+    "fileName": "pp502_se8_us.js",
+    "key": "pp502_se8_us",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "韩漫漫画",
+    "fileName": "pp503_www_manhwa_cc.js",
+    "key": "pp503_www_manhwa_cc",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "韩漫窝",
+    "fileName": "pp504_www_hanmanwo_com.js",
+    "key": "pp504_www_hanmanwo_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "顶漫画",
+    "fileName": "pp505_www_dingmanhua_com.js",
+    "key": "pp505_www_dingmanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "顶通漫画（H漫）",
+    "fileName": "pp506_www_2kande_com.js",
+    "key": "pp506_www_2kande_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "风之漫画",
+    "fileName": "pp507_m_fengmh_com.js",
+    "key": "pp507_m_fengmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "风车漫画",
+    "fileName": "pp508_m_qyy158_com.js",
+    "key": "pp508_m_qyy158_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "飞卢漫画",
+    "fileName": "pp509_mh_faloo_com.js",
+    "key": "pp509_mh_faloo_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "飞漫画",
+    "fileName": "pp510_m_feimh_com.js",
+    "key": "pp510_m_feimh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "飞漫画",
+    "fileName": "pp511_m_feimh5_com.js",
+    "key": "pp511_m_feimh5_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "香香漫画",
+    "fileName": "pp512_m_rungesc_com.js",
+    "key": "pp512_m_rungesc_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "鬼萝莉漫画",
+    "fileName": "pp513_www_gllmh_com.js",
+    "key": "pp513_www_gllmh_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "魔趣阁",
+    "fileName": "pp514_m_moquge_com.js",
+    "key": "pp514_m_moquge_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "鸟鸟韩漫（H漫）",
+    "fileName": "pp515_nnhanman_net.js",
+    "key": "pp515_nnhanman_net",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "鹿可漫画",
+    "fileName": "pp516_www_mhso_wang.js",
+    "key": "pp516_www_mhso_wang",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "黑白漫话",
+    "fileName": "pp517_m_heibaimanhua_com.js",
+    "key": "pp517_m_heibaimanhua_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "黑鼠吧",
+    "fileName": "pp518_www_heishuba_com.js",
+    "key": "pp518_www_heishuba_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "鼠绘漫画",
+    "fileName": "pp519_www_ishuhui_com.js",
+    "key": "pp519_www_ishuhui_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  },
+  {
+    "name": "龙王传说",
+    "fileName": "pp520_www_longwangchuanshuo_com.js",
+    "key": "pp520_www_longwangchuanshuo_com",
+    "version": "1.0.0",
+    "description": "皮皮喵PPcat · 依赖皮皮喵JS环境"
+  }
+]
