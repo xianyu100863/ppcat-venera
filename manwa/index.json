@@ -1,0 +1,16 @@
+[
+  {
+    "name": "漫蛙",
+    "fileName": "pp383_manwaup_cc.js",
+    "key": "pp383_manwaup_cc",
+    "version": "2.0.0",
+    "description": "漫蛙 · 原生 VeneraX 改写（图片 AES 解密）"
+  },
+  {
+    "name": "漫蛙防走失",
+    "fileName": "pp388_manwaur_cc.js",
+    "key": "pp388_manwaur_cc",
+    "version": "2.0.0",
+    "description": "漫蛙 · 原生 VeneraX 改写（图片 AES 解密）"
+  }
+]
